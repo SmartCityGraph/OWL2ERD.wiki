@@ -8,11 +8,11 @@
 
 ## 2. [Классы Top-Level](Классы-Top-Level)
 
-2.1. Класс [time:Duration](time:Duration)
+2.1. Класс [time:Duration](time-Duration)
 
-2.2. Класс [time:Instant](time:Instant)
+2.2. Класс [time:Instant](time-Instant)
 
-2.3. Класс [time:ProperInterval](time:ProperInterval)
+2.3. Класс [time:ProperInterval](time-ProperInterval)
 
 2.4. Класс [Геометрия](Геометрия)
 
